@@ -1,0 +1,6 @@
+{
+  "Devices.Api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "D:\\Projects\\Per\\1to1\\src\\Devices.Api",
+  "Devices.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "D:\\Projects\\Per\\1to1\\src\\Devices.Application",
+  "Devices.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "D:\\Projects\\Per\\1to1\\src\\Devices.Domain",
+  "Devices.Infrastructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "D:\\Projects\\Per\\1to1\\src\\Devices.Infrastructure"
+}

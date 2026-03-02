@@ -1,0 +1,15 @@
+D:\Projects\Per\1to1\src\Devices.Application\obj\Debug\net9.0\Devices.Application.csproj.AssemblyReference.cache
+D:\Projects\Per\1to1\src\Devices.Application\obj\Debug\net9.0\Devices.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\Per\1to1\src\Devices.Application\obj\Debug\net9.0\Devices.Application.AssemblyInfoInputs.cache
+D:\Projects\Per\1to1\src\Devices.Application\obj\Debug\net9.0\Devices.Application.AssemblyInfo.cs
+D:\Projects\Per\1to1\src\Devices.Application\obj\Debug\net9.0\Devices.Application.csproj.CoreCompileInputs.cache
+D:\Projects\Per\1to1\src\Devices.Application\bin\Debug\net9.0\Devices.Application.deps.json
+D:\Projects\Per\1to1\src\Devices.Application\bin\Debug\net9.0\Devices.Application.dll
+D:\Projects\Per\1to1\src\Devices.Application\bin\Debug\net9.0\Devices.Application.pdb
+D:\Projects\Per\1to1\src\Devices.Application\bin\Debug\net9.0\Devices.Domain.dll
+D:\Projects\Per\1to1\src\Devices.Application\bin\Debug\net9.0\Devices.Domain.pdb
+D:\Projects\Per\1to1\src\Devices.Application\obj\Debug\net9.0\Devices..50421DED.Up2Date
+D:\Projects\Per\1to1\src\Devices.Application\obj\Debug\net9.0\Devices.Application.dll
+D:\Projects\Per\1to1\src\Devices.Application\obj\Debug\net9.0\refint\Devices.Application.dll
+D:\Projects\Per\1to1\src\Devices.Application\obj\Debug\net9.0\Devices.Application.pdb
+D:\Projects\Per\1to1\src\Devices.Application\obj\Debug\net9.0\ref\Devices.Application.dll

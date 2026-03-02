@@ -1,0 +1,11 @@
+D:\Projects\Per\1to1\src\Devices.Domain\bin\Debug\net9.0\Devices.Domain.deps.json
+D:\Projects\Per\1to1\src\Devices.Domain\bin\Debug\net9.0\Devices.Domain.dll
+D:\Projects\Per\1to1\src\Devices.Domain\bin\Debug\net9.0\Devices.Domain.pdb
+D:\Projects\Per\1to1\src\Devices.Domain\obj\Debug\net9.0\Devices.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\Per\1to1\src\Devices.Domain\obj\Debug\net9.0\Devices.Domain.AssemblyInfoInputs.cache
+D:\Projects\Per\1to1\src\Devices.Domain\obj\Debug\net9.0\Devices.Domain.AssemblyInfo.cs
+D:\Projects\Per\1to1\src\Devices.Domain\obj\Debug\net9.0\Devices.Domain.csproj.CoreCompileInputs.cache
+D:\Projects\Per\1to1\src\Devices.Domain\obj\Debug\net9.0\Devices.Domain.dll
+D:\Projects\Per\1to1\src\Devices.Domain\obj\Debug\net9.0\refint\Devices.Domain.dll
+D:\Projects\Per\1to1\src\Devices.Domain\obj\Debug\net9.0\Devices.Domain.pdb
+D:\Projects\Per\1to1\src\Devices.Domain\obj\Debug\net9.0\ref\Devices.Domain.dll
